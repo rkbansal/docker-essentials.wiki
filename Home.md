@@ -16,5 +16,10 @@ Docker Basic Commands:
 
 7. docker exec [conatiner-name] [command]
 
-8. docker attach [container-id]
+8. docker exec -it [conatiner-name] [command]
 
+9. docker attach [container-id]
+
+10. docker rm [container-id]
+
+11. docker rmi [image-id]
